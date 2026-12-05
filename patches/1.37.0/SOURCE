@@ -1,5 +1,5 @@
 repository: https://github.com/alpinelinux/aports.git
 branch: 3.24-stable
-commit: 19183ccb0dbe746b94866f2873583f530ca7887e
-date: 2026-10-22
-package: busybox-1.37.0-r31
+commit: 5504df8c8b316d71b6c1aa4eae2d6f9665326536
+date: 2026-12-05
+package: busybox-1.37.0-r32
