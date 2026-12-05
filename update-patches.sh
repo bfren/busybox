@@ -13,7 +13,7 @@ BUSYBOX=${1:?Usage: ./update-patches.sh <busybox>}
 case "${BUSYBOX}" in
     1.36.1) ALPINE_BRANCH=3.20-stable ;;
     1.37.0) ALPINE_BRANCH=3.24-stable ;;
-    1.38.0) ALPINE_BRANCH=master ;;
+    1.38.0) ALPINE_BRANCH=3.25-stable ;;
     *) echo "No Alpine patch branch defined for BusyBox ${BUSYBOX}" >&2; exit 1 ;;
 esac
 
