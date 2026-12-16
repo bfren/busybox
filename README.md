@@ -23,12 +23,11 @@ across every Alpine and Debian image in my Docker ecosystem.
 | ---------- | ------------------- |
 | **1.36.1** | `3.20-stable`       |
 | **1.37.0** | `3.24-stable`       |
-| **1.38.0** | `master`            |
+| **1.38.0** | `3.25-stable`       |
 
 Every image is built for `linux/amd64`, `linux/arm64` and `linux/arm/v7`.
 
-BusyBox 1.37.0 and 1.38.0 are marked as 'unstable' by BusyBox, and the Alpine patches for 1.38.0 come from the
-`master` branch for edge builds.
+BusyBox 1.37.0 and 1.38.0 are marked as 'unstable' by BusyBox.
 
 > [!NOTE]
 > Before version `261012`, Alpine patches were downloaded but never applied to the compiled source, so
