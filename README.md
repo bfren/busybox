@@ -23,12 +23,11 @@ across every Alpine and Debian image in my Docker ecosystem.
 | ---------- | ------------------- |
 | **1.36.1** | `3.20-stable`       |
 | **1.37.0** | `3.24-stable`       |
-| **1.38.0** | `master`            |
+| **1.38.0** | `3.25-stable`       |
 
 Every image is built for `linux/amd64`, `linux/arm64` and `linux/arm/v7`.
 
-BusyBox 1.37.0 and 1.38.0 are marked as 'unstable' by BusyBox, and the Alpine patches for 1.38.0 come from the
-`master` branch for edge builds.
+BusyBox 1.37.0 and 1.38.0 are marked as 'unstable' by BusyBox.
 
 > [!NOTE]
 > Before version `261012`, Alpine patches were downloaded but never applied to the compiled source, so
@@ -40,7 +39,7 @@ Images are published to `quay.io/bfren-bin/busybox`:
 
 | Tag               | Example         |
 | ----------------- | --------------- |
-| `BUSYBOX-VERSION` | `1.37.0-261210` |
+| `BUSYBOX-VERSION` | `1.37.0-261216` |
 
 `VERSION` is the build date (`yymmdd`) in [VERSION](VERSION) - pin it to get exactly the same binary every time.
 Builds from any branch other than `main` add `-dev` to every tag. Each release is also a GitHub release, `v<VERSION>`,
@@ -77,7 +76,7 @@ You can find live examples in my [Alpine](https://github.com/bfren/docker-alpine
 
 ```Dockerfile
 # load BusyBox
-FROM quay.io/bfren-bin/busybox:1.37.0-261210 AS busybox
+FROM quay.io/bfren-bin/busybox:1.37.0-261216 AS busybox
 
 # use any version of Alpine or Debian
 FROM debian:13.7-slim AS build

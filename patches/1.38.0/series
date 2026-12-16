@@ -30,3 +30,4 @@
 0040-ash-fix-out-of-bounds-read-in-ifsbreakup.patch
 0041-less-Support-the-T-option.patch
 0042-modprobe-Check-for-ELF-header-to-determine-if-module.patch
+0043-awk-fix-use-after-free-when-evaluating-args-changes-.patch
